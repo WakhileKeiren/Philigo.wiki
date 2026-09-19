@@ -1,35 +1,28 @@
-# 🛠️ Installation
+# Installation
 
-## 🌐 Try the Live Demo (No Installation)
+## Try the Live Demo
 
-**Easiest way to see PhiliGo in action:**
+The fastest way to see PhiliGo in action is the hosted demo:
 
-👉 **[Open Live Demo](https://YOUR-USERNAME.github.io/philigo-demo/)**
+**https://wakhilekeiren.github.io/philigo/**
 
-> Replace `YOUR-USERNAME` with your GitHub username.
+No installation, no download. Open in any modern browser.
 
----
+## Run Locally
 
-## 💻 Run Locally
+PhiliGo is a static site. There is nothing to build, compile, or install.
 
-### Option 1: Direct Download (Simplest)
+**Option 1: Download and open.**
 
-1. Download `index.html` from this repo
-2. Double-click it
-3. It opens in your default browser ✅
+1. Clone or download this repository.
+2. Open `index.html` in any modern browser.
+3. That's it.
 
-**No dependencies. No build step. Just open the file.**
-
----
-
-### Option 2: Clone the Repository
+**Option 2: Clone via Git.**
 
 ```bash
-# Clone the repo
-git clone https://github.com/YOUR-USERNAME/philigo-demo.git
-cd philigo-demo
-
-# Open in browser
+git clone https://github.com/WakhileKeiren/philigo.git
+cd philigo
 open index.html       # macOS
 start index.html      # Windows
 xdg-open index.html   # Linux
