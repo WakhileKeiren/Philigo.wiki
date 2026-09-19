@@ -1,99 +1,67 @@
-# 🎮 Features
+# Features
 
-PhiliGo offers **two distinct user experiences** in one app.
+## For Children
 
----
+**Four playable games.** Each game is fully functional, not a mockup.
 
-## 👦 Child Mode (Game-Based)
+- **Pill Runner** — an endless runner where the character collects pills and dodges obstacles. Tap left or right to change lanes. Speed increases over time. High scores are saved.
 
-### 🏃 Pill Runner Mini-Game
-A running game (Subway Surfers style) where the character collects **pills instead of coins**.
+- **Pill Match** — a match-3 puzzle. Swap adjacent tiles to line up three or more identical icons. Matched tiles pop, new tiles fall, and chains resolve automatically. A hint system is available for 5 coins.
 
-| Mechanic | Description |
-|----------|-------------|
-| **Pill Collection** | Character collects pills → becomes stronger |
-| **Coins** | Earned by collecting pills → unlock rewards |
-| **Lives** | Extra lives earned through consistent adherence |
-| **Levels** | Level up every 5 pills collected |
-| **Streaks** | Track consecutive days of adherence 🔥 |
+- **Memory Cards** — flip cards to find matching pairs of medical icons. Tracks moves, time, and score. A time bonus rewards fast completion.
 
-### 🧩 Additional Mini-Games
-- 🧩 **Puzzle Games** — with pill collection mechanics
-- ❓ **Quiz Games** — TB education disguised as fun
-- 🎯 **Achievements** — unlock badges for milestones
+- **TB Quiz** — ten questions about TB treatment, adherence, side effects, and nutrition. Each answer comes with an explanation. Correct answers earn coins.
 
-### 🔔 Reminders
-- Time-based notifications
-- Fun animations to remind children to take medication
-- "New day!" celebrations
+**Daily pill tracker.** Three pill slots per day (morning, afternoon, evening). Tap a slot when the dose is taken. Each tap earns coins, builds a streak, and triggers a celebration when all three are completed.
 
-### 📊 Progress Tracking
-- Visual treatment journey
-- See how far you've come
-- Reward celebrations for milestones
+**Coins and rewards.** Coins are earned from taking pills and playing games. They accumulate and can be used for hints or simply collected as a score.
 
----
+**Twelve achievements.** Badges unlock for milestones: first pill taken, seven-day streak, 50 coins collected, quiz master, and more. Each unlock triggers a modal and a notification sound.
 
-## 🩺 Parent / Healthcare Provider Mode
+**Progress ring.** A visual ring on the home screen shows the percentage of the 180-day treatment journey completed.
 
-> 🔒 **PIN-protected** to prevent children from accessing clinical data
+**Treatment day counter.** Shows which day of treatment the child is on, out of 180.
 
-### 📈 Adherence Dashboard
-- Weekly adherence chart (Mon–Sun)
-- Percentage adherence vs. goal
-- Missed dose alerts
-- Child progress summary
+**Sound effects and haptics.** Simple tones generated via the Web Audio API — no audio files needed. Vibration feedback on supported devices.
 
-### 📖 Educational Content
-- **Side effects explained:**
-  - Common: nausea, loss of appetite, rash
-  - Urgent: difficulty breathing, severe vomiting, jaundice
-- **Support tips** for caregivers
-- **When to seek urgent care** guidance
+**Dark mode.** Toggle between light and dark themes.
 
-### 📅 Appointment Management
-- Next appointment details
-- Location & provider info
-- Automated reminders
+## For Caregivers and Healthcare Workers
 
-### 📞 Communication Tools
-- Contact healthcare provider directly
-- Report concerns
-- Ask questions
+**PIN-protected access.** The caregiver dashboard requires a four-digit PIN set during onboarding. Children cannot access clinical data.
 
----
+**Adherence dashboard.** A weekly grid shows which days had all doses taken, which were missed, and which is today. Colour coding makes patterns immediately visible.
 
-## 🛠️ Technical Features
+**Statistics panel.** Displays adherence rate, total pills taken, current streak, missed doses, and treatment day.
 
-| Feature | Description |
-|---------|-------------|
-| 📱 **Android Native** | Built for Android (90.1% market share in Eswatini) |
-| 📴 **Offline-Capable** | Works without internet |
-| 🔄 **3G Sync** | Auto-syncs when connectivity available |
-| 🌐 **Bilingual** | English & Siswati |
-| 🔒 **PIN Protection** | Adult mode secured |
-| 🎨 **Child-Friendly UI** | Large buttons, bright colours, emojis |
+**Alerts.** Automatic notifications for missed doses, milestone streaks, and upcoming appointments.
 
----
+**Education hub.** Three sections: about TB treatment, common side effects, and when to seek urgent care. Content is written for caregivers, not children.
 
-## 📱 Platform Support
+**Side-effect guide.** Lists common side effects (nausea, appetite loss, orange urine) and clearly separates them from urgent warning signs (difficulty breathing, jaundice, severe rash).
 
-| Platform | Status |
-|----------|--------|
-| Android | ✅ Launch platform |
-| iOS | ❌ Out of scope (initial release) |
-| Web | ❌ Not planned |
+**Appointment tracking.** Upcoming clinic visits with dates, times, locations, and provider names. Badges indicate urgency.
 
----
+**Supporting your child section.** Practical guidance on encouraging adherence without punishment.
 
-## 🎯 Target Users
+## Technical Features
 
-| User | Age | Primary Need |
-|------|-----|--------------|
-| **Children with TB** | 6–15 | Fun, engaging adherence support |
-| **Parents/Caregivers** | Adult | Monitoring & education |
-| **Healthcare Workers** | Adult | Adherence tracking & communication |
+**Progressive Web App.** Installable on Android home screens. Launches standalone without a browser UI.
 
----
+**Offline support.** A service worker caches all HTML, CSS, JavaScript, and manifest files. The app works with no internet connection after first load.
 
-**Next:** [🛠️ Installation →](Installation)
+**No backend.** No server, no database, no API keys. Everything runs client-side.
+
+**Device-local storage.** Game state, adherence data, and achievements are stored in the browser's local storage. Data persists between sessions but never leaves the device.
+
+**Zero dependencies.** No npm packages, no CDN libraries (other than Google Fonts). The entire app is plain HTML, CSS, and JavaScript.
+
+**Mobile-first layout.** Designed for a 480px-wide viewport but responsive up to tablet size.
+
+**Sound via Web Audio API.** All sound effects are generated programmatically — no MP3 or WAV files.
+
+**Haptic feedback.** Vibration patterns on supported devices for taps, wins, and errors.
+
+**Accessible colour contrast.** Text and UI elements meet WCAG AA contrast ratios in both light and dark modes.
+
+**Reduced motion support.** Animations respect the user's `prefers-reduced-motion` setting where applicable.
