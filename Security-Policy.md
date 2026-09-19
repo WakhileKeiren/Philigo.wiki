@@ -49,9 +49,8 @@ Even though data stays on-device, we still take precautions:
 
 Instead, email directly:
 
-📧 **[your-email@example.com]**
-
-> Replace with your real email address, or use the contact on your Linktree.
+📧 **keirenmavimbela@gmail.com**
+**https://linktr.ee/wakhilekeirenmavimbela**
 
 Please include:
 - A clear description of the issue
@@ -97,54 +96,3 @@ This means PhiliGo complies with the spirit of COPPA, GDPR-K, and Eswatini's dat
 
 ---
 
-## 🔧 How to Add This Security Policy to Your GitHub Repo
-
-GitHub has a special place for security policies. Here's how to enable it:
-
-### Step 1: Create the file
-
-1. In your repo, click **Add file → Create new file**
-2. Name it: `SECURITY.md`
-3. Paste this policy (or your own)
-4. Commit
-
-### Step 2: Verify it appears
-
-1. Go to your repo's **Security** tab
-2. You should see **"Security policy"** listed on the left sidebar
-3. Click it — your policy appears
-
-### Step 3: Enable private vulnerability reporting
-
-1. Go to **Settings → Security → Code security and analysis**
-2. Find **"Private vulnerability reporting"**
-3. Click **Enable**
-4. Now researchers can report issues privately through GitHub
-
-### Step 4: Enable Dependabot (optional)
-
-1. Same settings page
-2. Find **"Dependabot alerts"** → Enable
-3. Find **"Dependabot security updates"** → Enable
-
-PhiliGo has zero dependencies, so Dependabot won't find anything — but it's good practice.
-
----
-
-## 📋 Security Checklist for Contributors
-
-Before submitting a pull request, check:
-
-- [ ] No `eval()` or `Function()` constructors
-- [ ] No `innerHTML` with unsanitised user input
-- [ ] No hardcoded API keys or secrets
-- [ ] No external scripts loaded from untrusted CDNs
-- [ ] No data sent to third-party servers
-- [ ] All user input is escaped before display
-- [ ] No `localStorage` keys that could leak PII
-
----
-
-## 📜 License Note
-
-This security policy is provided as-is. It does not create any legal warranty or obligation. PhiliGo is a personal project, not a certified medical device.
