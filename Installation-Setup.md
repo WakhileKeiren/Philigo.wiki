@@ -4,7 +4,7 @@
 
 **Easiest way to see PhiliGo in action:**
 
-👉 **[Open PhiliGo](https://wakhilekeiren.github.io/philigo-demo/))**
+👉 **[Open PhiliGo](https://wakhilekeiren.github.io/philigo-demo/)**
 
 
 ---
