@@ -1,68 +1,61 @@
 # 💊 PhiliGo
 
-### A gamified TB treatment companion for children in Eswatini
+### Your TB Adventure Companion
 
-> **"Curating hope, one pixel & one conversation at a time."**
+PhiliGo is a gamified mobile app that helps children on TB treatment stay on track — turning daily medicine into an adventure with games, rewards, and a friendly companion.
 
 ---
 
-## What is PhiliGo?
+## 🎯 What PhiliGo Does
 
-**PhiliGo** is a mobile-first web app that helps children (ages 6–15) stay on tuberculosis (TB) treatment by turning daily medication into an adventure. It combines **real playable games**, **reminders**, **education in English and siSwati**, and a **PIN-protected caregiver dashboard** — all in one lightweight, offline-capable app.
+PhiliGo helps children aged 6–15 in Eswatini remember their TB medicine, attend clinic visits, and understand their treatment — all through play. Parents and healthcare workers get their own private dashboard to monitor progress.
 
-Built with vanilla HTML, CSS, and JavaScript. No frameworks. No backend. No tracking. **Your data stays on your device.**
+**The app does three things:**
+
+- 🎮 **Makes medicine fun** — kids earn coins, unlock badges, and play 4 real games
+- 📊 **Tracks adherence** — every dose logged, every streak celebrated
+- 👨‍👩‍👧 **Supports caregivers** — PIN-protected dashboard with alerts, education, and visit tracking
 
 ---
 
 ## 🚀 Quick Links
 
-| Page | What you'll find |
-|------|------------------|
-| [📖 About PhiliGo](About-PhiliGo) | The story, mission, and who it's for |
-| [🎮 Features](Features) | Every game, every tool, every feature |
-| [🛠️ Installation](Installation) | How to run it, deploy it, install it |
-| [🔐 Security Policy](Security-Policy) | How we protect children and their data |
-| [🛡️ Privacy Policy](Privacy-Policy) | What we collect (and what we don't) |
-| [📋 Terms of Use](Terms-of-Use) | The rules of the road |
-| [⚙️ Settings & Configuration](Settings) | Customise the app for your family |
-| [🤝 Contributing](Contributing) | How to help improve PhiliGo |
-| [🗺️ Roadmap](Roadmap) | What's coming next |
-| [❓ FAQ](FAQ) | Answers to common questions |
-| [🆘 Support](Support) | Get help, report a bug |
-| [📄 License](License) | Open-source terms |
+- [📖 About PhiliGo](About-PhiliGo) — the story, the why, and who it's for
+- [🎮 Games](Games) — all 4 playable games explained
+- [🛠️ Installation & Setup](Installation-Setup) — how to run and deploy
+- [🔒 Security Policy](Security-Policy) — how we protect children's data
+- [⚙️ Settings & Configuration](Settings-Configuration) — every setting explained
+- [🤝 Contributing](Contributing) — how to help
+- [📄 License](License) — usage terms
 
 ---
 
-## 👤 Creator
+## 💡 Where PhiliGo Came From
+
+The idea for PhiliGo was first proposed by **Ms Faith D. Dlamini**, lecturer at the University of Eswatini, as a way to explore how gamification could support paediatric TB treatment in Eswatini. What started as a classroom exercise grew into a real product — built as a personal project by **Wakhile Keiren Mavimbela** because the problem mattered.
+
+---
+
+## 👤 About the Builder
 
 **Wakhile Keiren Mavimbela**
-- 🌐 [Linktree](https://linktr.ee/wakhilekeirenmavimbela) — *Digital Phara · Future psych nurse · Curating hope*
-- 📍 Eswatini 🇸🇿
-- 🎓 University of Eswatini — Faculty of Health Sciences
-- 💡 Passionate about health informatics, mental health, and digital tools for African communities
+
+- Digital Phara · Future psych nurse
+- "Let's talk about systems: mind & medicine."
+- "Curating hope, one pixel & one conversation at a time."
+- Communications Manager, UNESWA Mental Health Society
+- Health Informatics & Biotechnology explorer
+
+🔗 [Connect on Linktree](https://linktr.ee/wakhilekeirenmavimbela)
 
 ---
 
-## 🙏 Origin Story
+## 🌍 Why This Matters
 
-The **original concept** for a gamified TB adherence tool was introduced by **Ms Faith D. Dlamini**, a lecturer at the University of Eswatini's Faculty of Health Sciences, as a teaching framework for digital health project planning.
-
-Wakhile took that seed idea and **independently built, designed, coded, and shipped the actual application** — as a personal project, not a coursework submission.
-
-> *"The plan was the assignment. Building it was a choice."*
+Eswatini is one of the 30 high TB/HIV burden countries globally. Children are especially vulnerable to poor treatment outcomes because they depend on caregivers to remember daily medicine. PhiliGo was built to close that gap — with play, not punishment.
 
 ---
 
-## 🌍 Why TB Adherence Matters in Eswatini
+## ⚕️ Medical Disclaimer
 
-Eswatini is one of the 30 highest TB/HIV burden countries globally. Children on TB treatment face unique challenges:
-- 6+ months of daily medication
-- Dependence on caregivers to remember doses
-- Long gaps between clinic visits
-- Limited child-friendly educational tools
-
-PhiliGo is a small, focused answer to a big problem.
-
----
-
-**Ready to explore?** → [📖 About PhiliGo](About-PhiliGo)
+PhiliGo is a **treatment-support tool only**. It does not diagnose TB, prescribe medicine, or replace professional medical care. Always follow the advice of your nurse or doctor.
