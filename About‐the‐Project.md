@@ -1,98 +1,45 @@
-# 📖 About the Project
+# About PhiliGo
 
-## 🩺 Problem Statement
+## The Problem
 
-Tuberculosis remains a critical public health challenge in Eswatini:
+Tuberculosis remains one of the most significant public health challenges in Eswatini, which is classified among the 30 high TB/HIV burden countries globally. Children are especially vulnerable: they depend entirely on caregivers to administer daily medication, they may not understand why they must take pills even when they feel well, and treatment lasts for six months or longer. The result is missed doses, clinic absences, and — in the worst cases — treatment interruption and drug resistance.
 
-- 🇸🇿 Eswatini is classified as one of the **30 high TB/HIV burden countries** globally
-- 📊 Estimated incidence: **350 cases per 100,000** population (2023)
-- 📉 Only **55%** of estimated TB cases diagnosed & treated in 2024 (vs. WHO target of 90%)
-- 👶 Children are particularly vulnerable to poor outcomes
-- ⚠️ ~9% of TB patients die, ~5% are lost to follow-up
-- 🧬 Poor adherence leads to **drug resistance**
+Existing adherence tools tend to be designed for adults. They are clinical, text-heavy, and built around reminders rather than engagement. A child opening a reminder app is not motivated to return. A child opening a game is.
 
-### Why children struggle with adherence:
+## The Idea
 
-| Challenge | Impact |
-|-----------|--------|
-| Forgetfulness | Missed doses |
-| Lack of understanding | Loss of motivation |
-| Side effects | Treatment abandonment |
-| No visible immediate benefit | Poor engagement |
-| Long treatment duration (6+ months) | Fatigue & drop-off |
+PhiliGo asks a simple question: what if the daily act of taking medicine could be embedded inside a game the child actually wants to play?
 
----
+The app gives children a reason to check in every day. They collect pills in games, earn coins, unlock achievements, and watch their treatment journey progress. Meanwhile, behind a PIN-protected caregiver mode, parents and healthcare workers can see adherence data, read side-effect guidance, and manage clinic appointments.
 
-## 💡 Proposed Solution
+The name comes from the Siswati word **"philisi"** (pill), combined with **"Go"** — a call to action, a sense of momentum.
 
-**PhiliGo** — a gamified Android app with two modes:
+## Who It's For
 
-### 👦 Child Mode (Game-Based)
-- A running game (like Subway Surfers) where characters **collect pills** instead of coins
-- Multiple mini-games: puzzles, quizzes, runners
-- **Reward system** based on adherence: extra lives, coins, achievements
-- Time-based reminders with fun animations
-- Visual progress tracking of the treatment journey
+**Children aged 6–15** who are on TB treatment. They interact with the game layer: pill collection, rewards, streaks, and age-appropriate education.
 
-### 🩺 Parent / Healthcare Provider Mode (PIN-Protected)
-- Side effect education & urgent care guidance
-- Appointment scheduling & reminders
-- Adherence monitoring dashboard
-- Communication tools
+**Parents and caregivers.** They use the caregiver dashboard to monitor adherence, understand side effects, know when to seek urgent care, and track upcoming clinic visits.
 
----
+**Healthcare workers.** They use the same dashboard to review adherence patterns and follow up on missed doses between clinic visits.
 
-## 🎯 Project Objectives
+## What PhiliGo Is — and Isn't
 
-### Primary Objective
-> Develop and launch a functional, user-friendly, gamified mobile application (PhiliGo) that improves TB treatment adherence among children aged 6–15 in Eswatini **within 3 months**.
+PhiliGo is a **treatment support tool**. It helps children remember, engage, and stay motivated. It provides education and adherence tracking.
 
-### Secondary Objectives
-- 📈 Increase adherence rates by **at least 20%** within 6 months of launch
-- 📉 Reduce loss to follow-up by **15%** within the first year
-- 👨‍👩‍👧 Provide parents with monitoring & education tools
-- 🏥 Equip healthcare providers with adherence tracking
-- 💰 Create a sustainable revenue model via app sales
+PhiliGo is **not** a diagnostic tool. It does not prescribe medication, change treatment regimens, replace clinical judgment, or provide emergency services. Every child using PhiliGo remains under the care of their healthcare provider.
 
----
+## Design Principles
 
-## 🔍 Project Scope
+**Child-first.** Every interface designed for the child uses large touch targets, bright colours, simple language, and immediate feedback. No reading is required to play.
 
-### ✅ In-Scope
-- Android app development (offline-capable)
-- Child mode (game-based) + Parent mode (PIN-protected)
-- Adherence tracking, reminders, education content
-- User testing with 30 children & 10 parents
-- Google Play Store launch within 3 months
+**Privacy by default.** All data stays on the device. There is no account creation, no cloud sync, no analytics, no third-party tracking. Caregiver data is protected by a PIN.
 
-### ❌ Out-of-Scope
-- iOS development (initial launch is Android-only)
-- Integration with Ministry of Health EHR systems
-- Web-based provider dashboard
-- Multi-language beyond English & Siswati
-- Full-scale clinical efficacy trial
+**Offline-capable.** The app is built as a Progressive Web App with a service worker that caches all assets. It works fully without an internet connection.
 
----
+**Culturally grounded.** The app is designed for the Eswatini context — Android-first, low-bandwidth, familiar food references, and the option for Siswati-language content in future versions.
 
-## 📦 Deliverables
+**Evidence-informed.** Educational content is drawn from WHO TB treatment guidance and published literature on digital adherence technologies. Game mechanics are based on established behavioural principles: variable rewards, streaks, and visible progress.
 
-1. ✅ Fully functional Android mobile application
-2. ✅ Design documents & UI mockups
-3. ✅ Game design documentation
-4. ✅ User testing report & feedback analysis
-5. ✅ Google Play Store listing
-6. ✅ User manuals & training materials
-7. ✅ Project closure report
+## Credit
 
----
-
-## 🏛️ Alignment with National Priorities
-
-PhiliGo supports:
-- 🇸🇿 **Eswatini National Health Sector Strategic Plan 2024–2028**
-- 🌍 **WHO's End TB Strategy** (goal: end TB by 2030)
-- 📱 **Eswatini's digital health agenda**
-
----
-
-**Next:** [🎮 Features →](Features)
+The original concept was raised by **Ms Faith D. Dlamini**, a lecturer at the University of Eswatini, as part of a broader discussion about digital health solutions for paediatric TB adherence. The idea was taken forward, designed, built, and maintained by **Wakhile Keiren Mavimbela**.
