@@ -4,9 +4,8 @@
 
 **Easiest way to see PhiliGo in action:**
 
-👉 **[Open PhiliGo](https://YOUR-USERNAME.github.io/philigo/)**
+👉 **[Open PhiliGo](https://wakhilekeiren.github.io/philigo-demo/))**
 
-> Replace `YOUR-USERNAME` with your GitHub username.
 
 ---
 
