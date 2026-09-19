@@ -1,45 +1,68 @@
-# About PhiliGo
+# 📖 About PhiliGo
 
 ## The Problem
 
-Tuberculosis remains one of the most significant public health challenges in Eswatini, which is classified among the 30 high TB/HIV burden countries globally. Children are especially vulnerable: they depend entirely on caregivers to administer daily medication, they may not understand why they must take pills even when they feel well, and treatment lasts for six months or longer. The result is missed doses, clinic absences, and — in the worst cases — treatment interruption and drug resistance.
+Tuberculosis remains one of Eswatini's biggest public health challenges. Children on TB treatment face a unique set of barriers:
 
-Existing adherence tools tend to be designed for adults. They are clinical, text-heavy, and built around reminders rather than engagement. A child opening a reminder app is not motivated to return. A child opening a game is.
+- They depend on parents or caregivers to remember daily medicine
+- Treatment lasts 6 months (180 days) — long enough for motivation to fade
+- Missing doses can lead to treatment failure and drug resistance
+- Most digital adherence tools are designed for adults, not children
+- Caregivers often forget appointment dates and miss side-effect warning signs
 
-## The Idea
+## The Solution
 
-PhiliGo asks a simple question: what if the daily act of taking medicine could be embedded inside a game the child actually wants to play?
+PhiliGo turns treatment into an adventure.
 
-The app gives children a reason to check in every day. They collect pills in games, earn coins, unlock achievements, and watch their treatment journey progress. Meanwhile, behind a PIN-protected caregiver mode, parents and healthcare workers can see adherence data, read side-effect guidance, and manage clinic appointments.
+**For children:** A running game, a matching game, a memory game, and a quiz — all built around collecting pills, earning coins, and unlocking achievements. Every dose taken in real life is rewarded in the game.
 
-The name comes from the Siswati word **"philisi"** (pill), combined with **"Go"** — a call to action, a sense of momentum.
+**For caregivers:** A PIN-protected dashboard showing adherence rates, missed doses, upcoming appointments, side-effect education, and when to seek urgent care.
+
+**For healthcare workers:** A simple view of patient progress that complements — but never replaces — clinical judgement.
+
+## Where the Idea Came From
+
+The concept was first proposed by **Ms Faith D. Dlamini**, lecturer at the University of Eswatini, as a project to explore gamification for paediatric TB adherence. Wakhile Keiren Mavimbela took the idea and built it into a real, functioning product.
+
+## Objectives
+
+- Improve TB treatment adherence among children aged 6–15
+- Reduce loss to follow-up
+- Give caregivers practical tools to manage treatment schedules
+- Provide age-appropriate, bilingual TB education
+- Support healthcare workers with adherence monitoring
+- Build a scalable, low-cost digital health product for the Eswatini context
+
+## What PhiliGo Is NOT
+
+- ❌ Not a diagnostic tool
+- ❌ Not a prescribing tool
+- ❌ Not a replacement for nurses, doctors, or emergency services
+- ❌ Not a full electronic medical record system
 
 ## Who It's For
 
-**Children aged 6–15** who are on TB treatment. They interact with the game layer: pill collection, rewards, streaks, and age-appropriate education.
+- 🧒 **Children (6–15)** on TB treatment
+- 👨‍👩‍👧 **Parents and caregivers**
+- 👩‍⚕️ **TB nurses and community health workers**
 
-**Parents and caregivers.** They use the caregiver dashboard to monitor adherence, understand side effects, know when to seek urgent care, and track upcoming clinic visits.
+## Languages
 
-**Healthcare workers.** They use the same dashboard to review adherence patterns and follow up on missed doses between clinic visits.
+PhiliGo supports **English** and **siSwati** — because health information should be in the language children think in.
 
-## What PhiliGo Is — and Isn't
+## Technology Philosophy
 
-PhiliGo is a **treatment support tool**. It helps children remember, engage, and stay motivated. It provides education and adherence tracking.
+PhiliGo is built with:
 
-PhiliGo is **not** a diagnostic tool. It does not prescribe medication, change treatment regimens, replace clinical judgment, or provide emergency services. Every child using PhiliGo remains under the care of their healthcare provider.
+- **Zero dependencies** — no frameworks, no build step, no backend
+- **Offline-first** — works without internet, because connectivity in Eswatini is not guaranteed
+- **Privacy-first** — all data stays on the device
+- **Single-file architecture** — easy to host, easy to fork, easy to learn from
 
-## Design Principles
+## Alignment
 
-**Child-first.** Every interface designed for the child uses large touch targets, bright colours, simple language, and immediate feedback. No reading is required to play.
+PhiliGo supports:
 
-**Privacy by default.** All data stays on the device. There is no account creation, no cloud sync, no analytics, no third-party tracking. Caregiver data is protected by a PIN.
-
-**Offline-capable.** The app is built as a Progressive Web App with a service worker that caches all assets. It works fully without an internet connection.
-
-**Culturally grounded.** The app is designed for the Eswatini context — Android-first, low-bandwidth, familiar food references, and the option for Siswati-language content in future versions.
-
-**Evidence-informed.** Educational content is drawn from WHO TB treatment guidance and published literature on digital adherence technologies. Game mechanics are based on established behavioural principles: variable rewards, streaks, and visible progress.
-
-## Credit
-
-The original concept was raised by **Ms Faith D. Dlamini**, a lecturer at the University of Eswatini, as part of a broader discussion about digital health solutions for paediatric TB adherence. The idea was taken forward, designed, built, and maintained by **Wakhile Keiren Mavimbela**.
+- 🇸🇿 Eswatini National Health Sector Strategic Plan
+- 🌐 WHO Digital Adherence Technologies for TB
+- 🎯 WHO End TB Strategy
