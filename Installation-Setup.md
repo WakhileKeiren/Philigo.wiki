@@ -23,4 +23,4 @@
 ### Option 2: Clone with Git
 
 ```bash
-git clone https://(https://wakhilekeiren.github.io/philigo-demo/)
+git clone https://(https://wakhilekeiren.github.io/Philigo/)
